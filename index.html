@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+
+    <style>
+      * {
+        background-color: whitesmoke;
+        box-sizing: border-box;
+      }
+      div .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 400px;
+      }
+
+      div .header {
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+
+      form {
+        margin: 5px auto;
+        border: 3px solid black;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        width: 450px;
+      }
+
+      #course-select {
+        margin-bottom: 10px;
+      }
+
+      form input {
+        border: 1px solid lightgray;
+        border-radius: 5px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+
+      form select {
+        border: 1px solid lightgray;
+        border-radius: 5px;
+        padding: 10px;
+      }
+
+      div .button {
+        max-height: 10px;
+        display: flex;
+      }
+
+      form div button {
+        margin-left: 70px;
+        margin-top: 10px;
+        margin-right: 20px;
+        align-items: center;
+        background-color: navy;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <form action="" class="student-reg">
+        <div class="header">
+          <h1>Student Registration Form</h1>
+        </div>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+
+        <label for="gender">Gender:</label><br/>
+
+        <label for="gender">Male</label>
+        <input type="radio" id="gender" name="gender" value="male" required />
+
+        <label for="gender">Female</label>
+        <input type="radio" id="gender" name="gender" value="female" required />
+
+        <label for="course-select">Course Selection:</label>
+        <select id="course-select" name="course-select" required>
+          <option value="">Select a course</option>
+          <option value="cs">WEB 2</option>
+          <option value="it">WEB 3</option>
+        </select>
+
+        <label for="file">Upload Passport:</label>
+        <input type="file" id="myFile" name="filename" />
+
+        <input type="checkbox" id="terms" name="terms" required />
+        <label for="terms" class="tc"
+          >I agree to the terms and conditions</label
+        >
+
+        <div class="buttons">
+          <button type="submit" id="reg">Register</button>
+          <button type="reset" id="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
